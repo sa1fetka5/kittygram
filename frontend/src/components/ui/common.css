@@ -1,0 +1,66 @@
+:root {
+  --background: #f7f8fa;
+  --offset-base-size: 2px;
+  --common-border-radius: 18px;
+  --input-border-radius: 12px;
+  --button-border-radius: 10px;
+  --text-primary-color: #20242b;
+  --text-secondary-color: #777f8c;
+  --text-additional-color: #a0a7b2;
+  --text-white-color: #fff;
+  --text-black-color: #171a20;
+  --text-input-color: #737b87;
+  --text-link-color: #354052;
+  --text-option-color: #596273;
+  --btn-bgc: #252b35;
+  --logout-btn-bgc: #ffffff;
+  --logout-btn-border: #e6e9ee;
+  --header-shadow: #e8ebf0;
+  --colors-interface-form: #fff;
+  --color-input-focus: #596b83;
+  --color-input-invalid: #d64545;
+  --color-checkbox-border: #aeb6c2;
+  --scroll-track-color: #cbd1d9;
+  --scrollbar-color: var(--scroll-track-color) var(--background);
+  --scrollbar-width: thin;
+  --common-transition: all 0.22s ease;
+}
+
+@-moz-document url-prefix() { :root { scrollbar-color: var(--scrollbar-color); } }
+body::-webkit-scrollbar { width: 10px; }
+body::-webkit-scrollbar-track { background: var(--background); }
+body::-webkit-scrollbar-thumb { background: var(--scroll-track-color); border: 2px solid var(--background); border-radius: 8px; }
+body {
+  font-family: "Inter", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  padding: 0; margin: 0; color: var(--text-primary-color); background: var(--background);
+}
+.text { margin: 0; padding: 0; }
+.text_color_primary { color: var(--text-primary-color); }
+.text_color_secondary { color: var(--text-secondary-color); }
+.text_color_additional { color: var(--text-additional-color); }
+.text_color_black { color: var(--text-black-color); }
+.text_color_white { color: var(--text-white-color); }
+.text_color_red { color: var(--color-input-invalid); }
+.text_color_input { color: var(--text-input-color); }
+.text_color_link { color: var(--text-link-color); }
+.text_color_option { color: var(--text-option-color); }
+.text_type_h1 { font-family: "Inter", sans-serif; font-style: normal; font-weight: 700; font-size: 46px; line-height: 1.15; letter-spacing: -1.5px; }
+.text_type_h2-5 { font-family: "Inter", sans-serif; font-style: normal; font-weight: 650; font-size: 30px; line-height: 1.2; letter-spacing: -0.5px; }
+.text_type_h2 { font-family: "Inter", sans-serif; font-style: normal; font-weight: 650; font-size: 28px; line-height: 1.25; letter-spacing: -0.6px; }
+.text_type_h3 { font-family: "Inter", sans-serif; font-style: normal; font-weight: 650; font-size: 18px; line-height: 1.35; }
+.text_type_large { font-family: "Inter", sans-serif; font-style: normal; font-weight: 500; font-size: 15px; line-height: 1.4; }
+.text_type_medium { font-family: "Inter", sans-serif; font-style: normal; font-weight: 500; font-size: 13px; line-height: 24px; }
+.text_type_medium-20 { font-family: "Inter", sans-serif; font-style: normal; font-weight: 500; font-size: 13px; line-height: 20px; }
+.text_type_medium-18 { font-family: "Inter", sans-serif; font-style: normal; font-weight: 500; font-size: 13px; line-height: 18px; }
+.text_type_medium-16 { font-family: "Inter", sans-serif; font-style: normal; font-weight: 500; font-size: 13px; line-height: 16px; }
+.text_type_small { font-family: "Inter", sans-serif; font-style: normal; font-weight: 400; font-size: 11px; line-height: 15px; }
+.noselect { -webkit-touch-callout: none; -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none; }
+@media screen and (max-width: 430px) {
+ .text_type_large { font-size: 12px; line-height: 15px; }
+ .text_type_h1 { font-size: 30px; line-height: 1.2; letter-spacing: -0.8px; }
+ .text_type_h2 { font-size: 22px; line-height: 1.25; }
+ .text_type_h3 { font-size: 16px; line-height: 22px; }
+ .text_type_medium-20 { font-size: 11px; line-height: 20px; }
+}
